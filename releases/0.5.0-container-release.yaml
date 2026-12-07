@@ -1,0 +1,7 @@
+distribution_type: container
+container_release_tag: 0.5.0
+project: portal-ng/preferences
+ref: dcb89089b2af375751c9c34e94b4c086c645cf70
+containers:
+    - name: portal-ng/preferences
+      version: 0.5.0-20261204T2226
